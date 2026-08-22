@@ -1,0 +1,7 @@
+openai>=1.40.0
+opencv-python>=4.10,<5
+python-dotenv>=1.0.1
+rich>=13.7.1
+prompt-toolkit>=3.0.52
+SpeechRecognition>=3.17.0
+tiktoken>=0.7.0

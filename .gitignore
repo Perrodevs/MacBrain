@@ -1,0 +1,29 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de configuración y claves
+.env
+*.env
+
+# Estado y base de datos local de MacBrain
+.macbrain/
+.macbrain_memory.json
+
+# Caché de Python, pruebas y linter
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+
+# Compilación y paquetes
+dist/
+build/
+*.egg-info/
+
+# Archivos de sistema macOS
+.DS_Store
+.AppleDouble
+.LSOverride
