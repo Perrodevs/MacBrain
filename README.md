@@ -35,7 +35,7 @@ lista de argumentos, dentro de una raíz permitida y bajo una política visible.
 2. Prepara MacBrain:
 
 ```bash
-cd /Users/example/Desktop/MacBrain
+cd /TURUTA
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
