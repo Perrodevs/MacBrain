@@ -1,4 +1,4 @@
-# MacBrain 0.3
+# MacBrain 0.4
 
 Agente de IA local para macOS. Usa un modelo servido por LM Studio y combina
 conversación, memoria semántica, sesiones persistentes y herramientas con
